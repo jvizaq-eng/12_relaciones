@@ -156,6 +156,5 @@ int main() {
     rectangulo.escalar(2.0, 2.0);
     rectangulo.mostrarPoligono();
     cout << "Perimetro tras escalar: " << rectangulo.perimetro() << endl; 
-
     return 0;
 }
